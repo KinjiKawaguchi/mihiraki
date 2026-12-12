@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/KinjiKawaguchi/mihiraki/compare/v0.4.0...v0.4.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies ([#67](https://github.com/KinjiKawaguchi/mihiraki/issues/67)) ([a32f7e1](https://github.com/KinjiKawaguchi/mihiraki/commit/a32f7e12f27170c88746f3bce2db579faf75ba5e))
+
 ## [0.4.0](https://github.com/KinjiKawaguchi/mihiraki/compare/v0.3.0...v0.4.0) (2026-10-07)
 
 
