@@ -18,3 +18,7 @@ strictDepBuilds: true
 trustPolicyExclude:
   - semver@6.3.1
   - why-is-node-running@3.2.2
+# vite-prerender-plugin pins node-html-parser 6, whose css-select 5 pulls in an outdated css-what.
+# node-html-parser 9 keeps the same parse API and uses css-select 7.
+overrides:
+  vite-prerender-plugin>node-html-parser: 9.0.20
